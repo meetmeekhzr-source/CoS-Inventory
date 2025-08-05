@@ -192,6 +192,19 @@
     // ✅ INITIAL LOAD
     loadPartDropdown();
     loadInventory();
+
+    // ✅ INITIAL LOAD
+loadPartDropdown();
+loadInventory();
+
+// ✅ AUTO-REFRESH EVERY 60 SECONDS
+setInterval(() => {
+  console.log("🔄 Auto-refreshing part list and inventory...");
+  loadPartDropdown();
+  loadInventory();
+}, 60000); // 60,000 ms = 1 minute
+
   </script>
 </body>
 </html>
+
